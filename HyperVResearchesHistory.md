@@ -297,7 +297,7 @@ I'm not specalized in VBS, which is Hyper-V based security mechanism, therefore 
 # <center>&nbsp;Software and tools, working with Hyper-V</center>
 
 
-Linux Integration Services (LIS). [Link](https://github.com/LIS)  
+Linux Integration Services (LIS). [Link](https://github.com/torvalds/linux/tree/master/drivers/hv)  
 MemProcFS by Ulf Frisk [(@UlfFrisk)](https://www.x.com/UlfFrisk). [Link](https://github.com/ufrisk/MemProcFS)   
 SynthRdp by Kenji Mouri [(@MouriNaruto)](https://www.x.com/MouriNaruto). [Link](https://github.com/M2Team/NanaRun/tree/main/SynthRdp)   
 Plan 9 Remote Resource Protocol transport (including Hyper-V socket support) with Mile.Cirno project by Kenji Mouri [(@MouriNaruto)](https://www.x.com/MouriNaruto). [Link](https://github.com/ProjectMile/Mile.Cirno)  
